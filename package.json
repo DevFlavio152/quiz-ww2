@@ -3,8 +3,6 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-
-  "homepage": "https://DevFlavio152.github.io/quiz-ww2",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
